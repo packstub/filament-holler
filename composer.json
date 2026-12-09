@@ -42,7 +42,7 @@
         }
     ],
     "require": {
-        "filament/filament": "^4.13.3 || ^5.8.3",
+        "filament/filament": "^4.17.1 || ^5.12.1",
         "illuminate/contracts": "^12.69 || ^13.30",
         "packstub/holler": "^1.0",
         "php": "^8.3",

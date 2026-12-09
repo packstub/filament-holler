@@ -6,7 +6,7 @@
 | --- | --- |
 | PHP | 8.3 or newer |
 | Laravel | 12.69+ or 13.30+ |
-| Filament | 4.13.3+ or 5.8.3+ |
+| Filament | 4.17.1+ or 5.12.1+ |
 | packstub/holler | ^1.0, installed by Composer |
 | Browsers | any current one (WebRTC); the panel served over HTTPS, or `localhost`, since the camera and microphone need a secure context |
 
