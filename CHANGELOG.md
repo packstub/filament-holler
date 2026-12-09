@@ -2,7 +2,7 @@
 
 All notable changes to `packstub/filament-holler` are documented in this file.
 
-## Unreleased
+## 1.1.0 — 2026-12-09
 
 - The call window runs `@packstub/holler` 1.1.0: someone left alone in a call that rings again is no longer hung up as dropped
 - **Upgrading:** requires Filament 4.17.1+ or 5.12.1+, the first releases past Filament's security advisories of October and November 2026
