@@ -80,12 +80,12 @@ jobs:
             testbench: "10.*"
           - laravel: "13.*"
             testbench: "11.*"
-          # The floors: 4.13.3 and 5.8.3 are the declared minimums (the first releases past the MFA
-          # advisories PKSA-cnr1-6g7k-bp3d et al.), on the oldest PHP with the lowest versions of the rest.
-          - { php: "8.3", laravel: "12.*", testbench: "10.*", filament: "4.13.3", dependencies: "prefer-lowest" }
-          - { php: "8.3", laravel: "13.*", testbench: "11.*", filament: "4.13.3", dependencies: "prefer-lowest" }
-          - { php: "8.3", laravel: "12.*", testbench: "10.*", filament: "5.8.3", dependencies: "prefer-lowest" }
-          - { php: "8.3", laravel: "13.*", testbench: "11.*", filament: "5.8.3", dependencies: "prefer-lowest" }
+          # The floors: 4.17.1 and 5.12.1 are the declared minimums (the first releases past every Filament
+          # advisory up to PKSA-q7p6-368s-19tg, 2026-11-28), on the oldest PHP with the lowest versions of the rest.
+          - { php: "8.3", laravel: "12.*", testbench: "10.*", filament: "4.17.1", dependencies: "prefer-lowest" }
+          - { php: "8.3", laravel: "13.*", testbench: "11.*", filament: "4.17.1", dependencies: "prefer-lowest" }
+          - { php: "8.3", laravel: "12.*", testbench: "10.*", filament: "5.12.1", dependencies: "prefer-lowest" }
+          - { php: "8.3", laravel: "13.*", testbench: "11.*", filament: "5.12.1", dependencies: "prefer-lowest" }
 
     steps:
       - name: Checkout

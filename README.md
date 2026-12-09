@@ -33,7 +33,7 @@ Audio, video and screen-share calls between the users of a Filament panel, one o
 
 | Plugin | Filament | Laravel | PHP |
 | --- | --- | --- | --- |
-| 1.x | 4.13.3+, 5.8.3+ | 12.69+, 13.30+ | 8.3+ |
+| 1.x | 4.17.1+, 5.12.1+ | 12.69+, 13.30+ | 8.3+ |
 
 Calls run in every current browser (WebRTC). The panel must be served over HTTPS, or from `localhost`, since the camera and microphone need a secure context.
 
